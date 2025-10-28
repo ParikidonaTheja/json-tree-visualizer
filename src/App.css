@@ -1,0 +1,136 @@
+/* ---------- Global Styles ---------- */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9fafc;
+  color: #222;
+}
+
+/* ---------- App Layout ---------- */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ---------- Header ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4b6cb7;
+  color: white;
+  padding: 0.8rem 1.5rem;
+}
+
+.theme-btn {
+  background-color: white;
+  color: #4b6cb7;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.theme-btn:hover {
+  background-color: #e2e2e2;
+}
+
+/* ---------- Input Section ---------- */
+.input-container {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.5rem;
+  background-color: #f4f6f8;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  resize: vertical;
+  font-family: monospace;
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.buttons {
+  margin-top: 0.8rem;
+  display: flex;
+  gap: 0.8rem;
+}
+
+button {
+  background-color: #4b6cb7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover {
+  background-color: #3957a1;
+}
+
+button.clear {
+  background-color: #f44336;
+}
+button.clear:hover {
+  background-color: #d32f2f;
+}
+
+.error {
+  color: red;
+  margin-top: 8px;
+}
+
+/* ---------- Search Bar ---------- */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #eef1f4;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* ---------- ReactFlow Area ---------- */
+.reactflow-wrapper {
+  flex: 1; /* 👈 fills remaining screen space */
+  width: 100%;
+  background-color: #ffffff;
+}
+
+/* ---------- Dark Mode ---------- */
+.app.dark {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.app.dark .header {
+  background-color: #333;
+}
+
+.app.dark textarea {
+  background-color: #2b2b2b;
+  color: white;
+}
+
+.app.dark .reactflow-wrapper {
+  background-color: #181818;
+}
